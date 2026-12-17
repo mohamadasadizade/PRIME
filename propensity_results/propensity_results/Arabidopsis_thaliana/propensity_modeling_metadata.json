@@ -1,0 +1,26 @@
+{
+    "analyzer": "PropensityLandscapeAnalyzer",
+    "models": [
+        "Driver",
+        "Client",
+        "Regulator"
+    ],
+    "model_classes": {
+        "Driver": "LLPSPipeline",
+        "Client": "LLPSPipeline",
+        "Regulator": "LLPSPipeline"
+    },
+    "n_models": 3,
+    "n_proteins_total": 30403,
+    "n_proteins_remaining": 30403,
+    "n_proteins_removed": 0,
+    "protein_id_column": null,
+    "probability_cutoff": 0.0,
+    "generated_figures": [
+        "Driver_vs_Client.png",
+        "Driver_vs_Regulator.png",
+        "Client_vs_Regulator.png"
+    ],
+    "prediction_csv": "propensity_predictions.csv",
+    "statistics_available": false
+}
